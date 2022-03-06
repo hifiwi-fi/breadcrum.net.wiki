@@ -80,3 +80,7 @@ id
 * https://www.npmjs.com/package/express-session
 * https://www.npmjs.com/package/connect-redis
 
+## Full text search 
+
+* https://blog.crunchydata.com/blog/postgres-full-text-search-a-search-engine-in-a-database
+
