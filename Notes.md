@@ -84,3 +84,7 @@ id
 
 * https://blog.crunchydata.com/blog/postgres-full-text-search-a-search-engine-in-a-database
 
+## Client side content extraction
+
+https://www.youtube.com/watch?v=HiawfYnbX3Y
+
