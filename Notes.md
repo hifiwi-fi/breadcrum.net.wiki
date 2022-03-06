@@ -88,3 +88,8 @@ id
 
 https://www.youtube.com/watch?v=HiawfYnbX3Y
 
+## e2e encryption
+
+- https://jlongster.com/future-sql-web
+- https://github.com/SocketDev/wormhole-crypto
+- https://github.com/WebReflection/sqlite-worker
