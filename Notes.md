@@ -46,3 +46,21 @@ id
 ----
 (0 rows)
 ```
+
+## SQL & Migrations
+
+- https://www.meetspaceapp.com/2016/04/12/passwords-postgresql-pgcrypto.html
+- https://www.postgresql.org/docs/current/citext.html
+- https://www.depesz.com/2010/03/02/charx-vs-varcharx-vs-varchar-vs-text/
+- https://stackoverflow.com/questions/4848964/difference-between-text-and-varchar-character-varying
+- https://dba.stackexchange.com/questions/68266/what-is-the-best-way-to-store-an-email-address-in-postgresql
+- https://wiki.postgresql.org/wiki/Don%27t_Do_This#Don.27t_use_serial 
+- https://github.com/panva/node-openid-client 
+- https://www.starkandwayne.com/blog/uuid-primary-keys-in-postgresql/ 
+- https://www.postgresql.org
+- https://postgresapp.com
+- https://eggerapps.at/postico/
+- https://www.postgresqltutorial.com/postgresql-uuid/
+- https://www.postgresql.org/docs/9.4/uuid-ossp.html
+- https://medium.com/@alexishevia/storing-passwords-securely-with-postgresql-and-pgcrypto-87151a318998
+
