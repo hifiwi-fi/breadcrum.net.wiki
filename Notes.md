@@ -64,3 +64,19 @@ id
 - https://www.postgresql.org/docs/9.4/uuid-ossp.html
 - https://medium.com/@alexishevia/storing-passwords-securely-with-postgresql-and-pgcrypto-87151a318998
 
+## Session notes
+
+* https://github.com/jsumners/fastify-server-session
+* https://github.com/fastify/fastify-flash
+* https://github.com/mgcrea/fastify-session-redis-store
+* https://github.com/mgcrea/fastify-session-sodium-crypto
+* https://github.com/mgcrea/fastify-session
+* https://github.com/Phara0h/fastify-good-sessions
+* https://github.com/fastify/fastify-secure-session
+* https://github.com/jsumners/fastify-server-session
+* https://github.com/SerayaEryn/fastify-session
+* https://github.com/fastify/middie
+* https://github.com/fastify/fastify-express
+* https://www.npmjs.com/package/express-session
+* https://www.npmjs.com/package/connect-redis
+
