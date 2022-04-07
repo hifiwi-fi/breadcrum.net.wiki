@@ -63,6 +63,7 @@ id
 - https://www.postgresqltutorial.com/postgresql-uuid/
 - https://www.postgresql.org/docs/9.4/uuid-ossp.html
 - https://medium.com/@alexishevia/storing-passwords-securely-with-postgresql-and-pgcrypto-87151a318998
+- https://github.com/porsager/postgres
 
 ## Session notes
 
