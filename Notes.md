@@ -94,3 +94,7 @@ https://www.youtube.com/watch?v=HiawfYnbX3Y
 - https://jlongster.com/future-sql-web
 - https://github.com/SocketDev/wormhole-crypto
 - https://github.com/WebReflection/sqlite-worker
+
+## CSS references
+
+https://twitter.com/steve8708/status/1515413842657832964?s=12&t=UKrTFUOVUSTjQy8HOeiLlA
