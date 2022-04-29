@@ -2,7 +2,7 @@ Breadcrum.net: what is it?
 
 ### MVP
 
-- Bookmarking storage and organization. This is the primary 'atom' of the service. Everything hangs off of saving a 'bookmark' of a URL. 
+- Bookmarking storage and organization. This is the primary 'atom' of the service. Everything hangs off of saving a 'bookmark' of a URL. See http://pinboard.in and https://del.icio.us
 - Bookmarks have a title, description, tags and a read/unread state.
 - Lightweight content archival. Breadcrum saves the 'reader mode' view of a webpage, as well as images it can find. Full text archives provide a more automatic and complete solution to messy hand-organized titles, descriptions and tags. Content archival requires a paid account. Image storage may be subject to additional storage fees. These storage fees should be at cost from b2.
 - Content archival should provide different extraction methods
