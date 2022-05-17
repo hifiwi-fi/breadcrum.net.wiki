@@ -64,6 +64,10 @@ id
 - https://www.postgresql.org/docs/9.4/uuid-ossp.html
 - https://medium.com/@alexishevia/storing-passwords-securely-with-postgresql-and-pgcrypto-87151a318998
 - https://github.com/porsager/postgres
+- [MySQL - How to insert into table that has many-to-many relationship - Stack Overflow](https://stackoverflow.com/questions/19714308/mysql-how-to-insert-into-table-that-has-many-to-many-relationship)
+- [PostgreSql Many-to-Many with Non-relational SQL - Brendan Graetz](https://blog.bguiz.com/2017/postgres-many2many-sql-non-relational/)
+- [query - Multi-row insert in many to many relationship in PostgreSQL - Database Administrators Stack Exchange](https://dba.stackexchange.com/questions/212888/multi-row-insert-in-many-to-many-relationship-in-postgresql)
+- [Learn SQL](https://learnsql.com)
 
 ## Session notes
 
@@ -98,3 +102,18 @@ https://www.youtube.com/watch?v=HiawfYnbX3Y
 ## CSS references
 
 https://twitter.com/steve8708/status/1515413842657832964?s=12&t=UKrTFUOVUSTjQy8HOeiLlA
+
+## URL Cleaning
+
+- [DrKain/tidy-url: A Node Package & Userscript that removes tracking or garbage parameters from URLs making them shorter, cleaner and a lot nicer to read.](https://github.com/DrKain/tidy-url#readme)
+- [inframanufaktur/clean-urls: Utility to remove tracking parameters from a URL](https://github.com/inframanufaktur/clean-urls)
+
+## Email validation
+
+- [I Knew How To Validate An Email Address Until I Read The RFC | You’ve Been Haacked](https://haacked.com/archive/2007/08/21/i-knew-how-to-validate-an-email-address-until-i.aspx/)
+- [What's in a hostname?](https://www.netmeister.org/blog/hostnames.html)
+- [Your E-Mail Validation Logic is Wrong](https://www.netmeister.org/blog/email.html)
+
+## Twitter avatars
+
+> I remember I had to fight it, I think it has to be max 400x400px, and upload it via the mobile web interface
