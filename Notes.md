@@ -69,6 +69,13 @@ id
 - [query - Multi-row insert in many to many relationship in PostgreSQL - Database Administrators Stack Exchange](https://dba.stackexchange.com/questions/212888/multi-row-insert-in-many-to-many-relationship-in-postgresql)
 - [Learn SQL](https://learnsql.com)
 
+## SQL patch updates
+
+> for example, if you want to insert or update column_to_update and return the whole row afterward you can do something like INSERT ... ON CONFLICT unique_key_column DO UPDATE column_to_update = EXCLUDED.column_to_update RETURNING *
+
+- https://www.prisma.io/dataguide/postgresql/inserting-and-modifying-data/insert-on-conflict#using-the-do-update-action
+- https://www.postgresql.org/docs/current/sql-insert.html#SQL-ON-CONFLICT
+
 ## Session notes
 
 * https://github.com/jsumners/fastify-server-session
