@@ -117,3 +117,7 @@ https://twitter.com/steve8708/status/1515413842657832964?s=12&t=UKrTFUOVUSTjQy8H
 ## Twitter avatars
 
 > I remember I had to fight it, I think it has to be max 400x400px, and upload it via the mobile web interface
+
+## Markdown
+
+- https://github.com/showdownjs/showdown
