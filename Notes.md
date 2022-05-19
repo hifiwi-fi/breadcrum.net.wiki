@@ -120,6 +120,7 @@ https://twitter.com/steve8708/status/1515413842657832964?s=12&t=UKrTFUOVUSTjQy8H
 - [I Knew How To Validate An Email Address Until I Read The RFC | You’ve Been Haacked](https://haacked.com/archive/2007/08/21/i-knew-how-to-validate-an-email-address-until-i.aspx/)
 - [What's in a hostname?](https://www.netmeister.org/blog/hostnames.html)
 - [Your E-Mail Validation Logic is Wrong](https://www.netmeister.org/blog/email.html)
+- [check-if-email-exists](https://github.com/reacherhq/check-if-email-exists)
 
 ## Twitter avatars
 
