@@ -135,3 +135,12 @@ https://twitter.com/steve8708/status/1515413842657832964?s=12&t=UKrTFUOVUSTjQy8H
 ## Component style helpers
 
 - https://github.com/WebReflection/ustyler#readme
+
+## Heroku build pack stuff
+
+https://github.com/HYPERHYPER/heroku-buildpack-ffmpeg
+https://elements.heroku.com/search/buildpacks?q=yt-dlp
+https://github.com/getlantern/heroku-buildpack-yt-dlp
+https://github.com/Vincentvibe3/heroku-yt-dlp-buildpack/blob/main/bin/compile
+https://github.com/OzReinherz/heroku-yt-dlp-buildpack
+https://github.com/muhammedfurkan/heroku-buildpack-ytdlp
