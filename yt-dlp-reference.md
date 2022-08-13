@@ -12,3 +12,6 @@
 - https://github.com/ixc7/invidious-cli
 - https://socket.dev/npm/package/@resync-tv/yt-dl/files/0.1.6
 - https://github.com/msikma/ytarc/blob/develop/cli/index.js
+
+
+Java based tool: https://github.com/TeamNewPipe/NewPipeExtractor/pull/891
