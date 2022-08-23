@@ -4,6 +4,9 @@ Breadcrum.net: what is it?
 stateDiagram-v2
     [*] --> Breadcrum.net
     Breadcrum.net --> Accounts
+    iOS_macOS_App --> Breadcrum.net
+    Webextension --> Breadcrum.net
+    Web_client --> Breadcrum.net
     Breadcrum.net --> 📧TX_Email
     Accounts --> Account_verification
     📧TX_Email --> Account_verification
