@@ -1,5 +1,39 @@
 Breadcrum.net: what is it?
 
+```mermaid
+stateDiagram-v2
+    [*] --> Breadcrum.net
+    Breadcrum.net --> Accounts
+    Breadcrum.net --> 📧TX_Email
+    Accounts --> Account_verification
+    📧TX_Email --> Account_verification
+    Accounts --> 🔖Bookmarks
+    🔖Bookmarks --> 🏷Tags
+    😬Sensitive--> 🔖Bookmarks
+    ⭐️Starred --> 🔖Bookmarks
+    🔵Unread --> 🔖Bookmarks
+    😬Sensitive --> 🏷Tags
+    🔖Bookmarks --> 📡Feeds
+    📡Feeds --> 📼Episodes
+    🔖Bookmarks --> 📼Episodes
+    😬Sensitive --> 📼Episodes
+    📼Episodes --> ⤴️Redirect_yt_dlp
+    📼Episodes --> 🥩raw_url
+    📼Episodes --> 🎞yt_dlp_ffmpeg
+    🔖Bookmarks --> 🗄Archive
+    🗄Archive --> 📁File
+    🗄Archive --> 📃Reader_mode_archvie
+    🗄Archive --> 🎞yt_dlp_ffmpeg
+    🎞yt_dlp_ffmpeg --> 📁File
+    📃Reader_mode_archvie --> 📁File
+    📃Reader_mode_archvie --> 🗞Send_to_kindle
+    📃Reader_mode_archvie --> 🖨Print_queue
+    🐦Twitter_archive --> 📁File
+    🐦Twitter_archive --> 🧵Thread_unroll
+    🧵Thread_unroll --> 📁File
+    🗄Archive --> 🐦Twitter_archive
+```
+
 ### MVP
 
 - Bookmarking storage and organization. This is the primary 'atom' of the service. Everything hangs off of saving a 'bookmark' of a URL. See http://pinboard.in and https://del.icio.us
