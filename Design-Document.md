@@ -7,6 +7,8 @@ stateDiagram-v2
     Breadcrum.net --> 📧TX_Email
     Accounts --> Account_verification
     📧TX_Email --> Account_verification
+    📧TX_Email --> Invites
+    Accounts --> Invites
     Accounts --> 🔖Bookmarks
     🔖Bookmarks --> 🏷Tags
     😬Sensitive--> 🔖Bookmarks
