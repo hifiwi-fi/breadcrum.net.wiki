@@ -15,3 +15,5 @@
 
 
 Java based tool: https://github.com/TeamNewPipe/NewPipeExtractor/pull/891
+
+FAQ: https://github.com/yt-dlp/yt-dlp/wiki/FAQ#i-extracted-a-video-url-but-it-does-not-play-on-another-machine--in-my-web-browser
