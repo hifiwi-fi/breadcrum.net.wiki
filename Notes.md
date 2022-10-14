@@ -76,6 +76,8 @@ id
 - https://www.prisma.io/dataguide/postgresql/inserting-and-modifying-data/insert-on-conflict#using-the-do-update-action
 - https://www.postgresql.org/docs/current/sql-insert.html#SQL-ON-CONFLICT
 
+See also https://www.postgresql.org/docs/15/sql-merge.html in PostgreSQL 15
+
 ## Session notes
 
 * https://github.com/jsumners/fastify-server-session
