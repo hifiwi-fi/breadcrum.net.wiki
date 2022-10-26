@@ -123,6 +123,7 @@ https://twitter.com/steve8708/status/1515413842657832964?s=12&t=UKrTFUOVUSTjQy8H
 - [What's in a hostname?](https://www.netmeister.org/blog/hostnames.html)
 - [Your E-Mail Validation Logic is Wrong](https://www.netmeister.org/blog/email.html)
 - [check-if-email-exists](https://github.com/reacherhq/check-if-email-exists)
+- [ergo example](https://github.com/ergochat/ergo/blob/stable/docs/MANUAL.md#email-verification) This app sends DKIM verified email without an external MTU. We should do that to if I can. 
 
 ## Twitter avatars
 
